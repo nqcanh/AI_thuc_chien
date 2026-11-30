@@ -35,9 +35,9 @@ Hoàn thành luồng end-to-end website giới thiệu Team (`PM`, `BA`, `FE`, `
 
 ## Phase 2 — Optimize (Backlog / Sprint sau)
 
-- **US-06:** Contact Form gửi tin nhắn trực tiếp (`feature-request`, `size:M`)
-- **US-07:** Mục Dự án tiêu biểu của Team (`feature-request`, `size:M`)
-- **US-08:** Admin CMS quản lý thông tin thành viên (`feature-request`, `size:L`)
+- **US-06:** Contact Form gửi tin nhắn trực tiếp (`feature-request`, `size:M`) — [#9](https://github.com/nqcanh/AI/issues/9)
+- **US-07:** Mục Dự án tiêu biểu của Team (`feature-request`, `size:M`) — [#10](https://github.com/nqcanh/AI/issues/10)
+- **US-08:** Admin CMS quản lý thông tin thành viên (`feature-request`, `size:L`) — [#11](https://github.com/nqcanh/AI/issues/11)
 
 ---
 

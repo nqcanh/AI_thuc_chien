@@ -1,0 +1,110 @@
+[
+  {
+    "id": "pm-anh-nguyen",
+    "name": "Nguyễn Ngọc Anh",
+    "role": "PM",
+    "roleTitle": "Product & Project Manager",
+    "avatarUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80",
+    "bio": "Định hình tầm nhìn sản phẩm, tối ưu quy trình Agile/Scrum và điều phối nhịp nhàng giữa BA, Dev và Stakeholder để bàn giao đúng tiến độ.",
+    "skills": ["Scrum / Agile", "Product Strategy", "Sprint Planning", "Risk Management", "GitHub Projects"],
+    "experience": "Hơn 3 năm kinh nghiệm quản lý sản phẩm số và điều phối các dự án công nghệ ứng dụng AI, tối ưu hóa quy trình release theo chuẩn Open-SDLC.",
+    "featuredProjects": [
+      {
+        "name": "AI Execution Platform 2026",
+        "role": "Lead PM",
+        "description": "Điều phối triển khai nền tảng AI thực chiến với kiến trúc micro-deliveries, rút ngắn 40% chu kỳ sprint."
+      },
+      {
+        "name": "Team Portfolio & Showcase Portal",
+        "role": "Product Owner",
+        "description": "Xây dựng cổng thông tin năng lực đội ngũ với 100% acceptance criteria được kiểm thử tự động."
+      }
+    ],
+    "contactLinks": {
+      "email": "nguyenngocanh066206@gmail.com",
+      "linkedin": "https://linkedin.com/in/nqcanh",
+      "github": "https://github.com/nqcanh"
+    }
+  },
+  {
+    "id": "ba-minh-tran",
+    "name": "Trần Quang Minh",
+    "role": "BA",
+    "roleTitle": "Lead Business Analyst",
+    "avatarUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80",
+    "bio": "Cầu nối chuyển hóa bài toán nghiệp vụ phức tạp của khách hàng thành User Stories, SRS và Acceptance Criteria rõ ràng, khả thi.",
+    "skills": ["Requirement Elicitation", "BPMN / UML", "User Story Mapping", "API Functional Specs", "Wireframing"],
+    "experience": "Chuyên sâu phân tích nghiệp vụ các hệ thống Web Enterprise và AI Workflow, am hiểu việc chuẩn hóa quy trình phân rã tính năng.",
+    "featuredProjects": [
+      {
+        "name": "Omnichannel CRM Hub",
+        "role": "Senior BA",
+        "description": "Khảo sát và chuẩn hóa hơn 50 quy trình nghiệp vụ chăm sóc khách hàng đa kênh."
+      },
+      {
+        "name": "Automated SDLC Requirements Hub",
+        "role": "Business Analyst",
+        "description": "Xây dựng bộ tài liệu SRS mẫu và ma trận kiểm thử tính năng cho sản phẩm số."
+      }
+    ],
+    "contactLinks": {
+      "email": "nguyenngocanh066206@gmail.com",
+      "linkedin": "https://linkedin.com/in/ba-minhtran",
+      "github": "https://github.com/nqcanh"
+    }
+  },
+  {
+    "id": "fe-hoang-le",
+    "name": "Lê Huy Hoàng",
+    "role": "FE",
+    "roleTitle": "Senior Frontend Developer",
+    "avatarUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80",
+    "bio": "Đam mê kiến trúc UI hiện đại, hiệu năng cao, trải nghiệm responsive mượt mà và khả năng tiếp cận (Accessibility) chuẩn quốc tế.",
+    "skills": ["React", "Next.js", "TypeScript", "Tailwind CSS", "Zustand", "Responsive UI"],
+    "experience": "Chuyên gia phát triển ứng dụng web đơn trang và SSR bằng Next.js, tối ưu Core Web Vitals và thiết kế Design System tái sử dụng cao.",
+    "featuredProjects": [
+      {
+        "name": "Modern Team Showcase UI",
+        "role": "Lead Frontend",
+        "description": "Xây dựng giao diện responsive đa thiết bị, đạt điểm Lighthouse 98+ và tương thích toàn diện mobile."
+      },
+      {
+        "name": "Real-time Metrics Dashboard",
+        "role": "Frontend Engineer",
+        "description": "Tối ưu hóa khả năng render hàng ngàn dữ liệu dạng lưới với độ trễ dưới 16ms."
+      }
+    ],
+    "contactLinks": {
+      "email": "nguyenngocanh066206@gmail.com",
+      "linkedin": "https://linkedin.com/in/fe-hoangle",
+      "github": "https://github.com/nqcanh"
+    }
+  },
+  {
+    "id": "be-duc-vu",
+    "name": "Vũ Anh Đức",
+    "role": "BE",
+    "roleTitle": "Senior Backend Developer",
+    "avatarUrl": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=600&q=80",
+    "bio": "Thiết kế kiến trúc hệ thống backend ổn định, bảo mật, tối ưu hóa API latency và đảm bảo tính toàn vẹn dữ liệu qua Typed Contracts.",
+    "skills": ["Node.js / Express", "TypeScript", "PostgreSQL", "RESTful API", "Docker", "Zod Validation"],
+    "experience": "Nhiều năm kinh nghiệm thiết kế backend dịch vụ web, xây dựng API contract-first với cơ chế caching và xử lý ngoại lệ chặt chẽ.",
+    "featuredProjects": [
+      {
+        "name": "Team Data & Profile Service",
+        "role": "Lead Backend",
+        "description": "Phát triển REST API chuẩn OpenAPI/Zod, thời gian phản hồi p99 < 50ms và tích hợp container Docker."
+      },
+      {
+        "name": "High-Throughput Auth Gateway",
+        "role": "Backend Engineer",
+        "description": "Xây dựng cơ chế xác thực và phân quyền bảo mật cho hơn 100,000 active users."
+      }
+    ],
+    "contactLinks": {
+      "email": "nguyenngocanh066206@gmail.com",
+      "linkedin": "https://linkedin.com/in/be-ducvu",
+      "github": "https://github.com/nqcanh"
+    }
+  }
+]
