@@ -17,6 +17,8 @@ function GithubIcon({ className = "w-4 h-4" }: { className?: string }) {
   );
 }
 
+const API_BASE = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
+
 export default function HomePage() {
   const [selectedRole, setSelectedRole] = useState<RoleFilter>("All");
   const [members, setMembers] = useState<MemberSummary[]>([]);
@@ -34,7 +36,7 @@ export default function HomePage() {
     setLoading(true);
     setError(null);
     try {
-      const url = role === "All" ? "/api/members" : `/api/members?role=${role}`;
+      const url = role === "All" ? `${API_BASE}/api/members` : `${API_BASE}/api/members?role=${role}`;
       const res = await fetch(url);
       if (!res.ok) {
         throw new Error(`API trả về mã lỗi: ${res.status}`);
@@ -58,7 +60,7 @@ export default function HomePage() {
     setIsModalOpen(true);
     setDetailLoading(true);
     try {
-      const res = await fetch(`/api/members/${id}`);
+      const res = await fetch(`${API_BASE}/api/members/${id}`);
       if (!res.ok) {
         throw new Error("Không thể tải chi tiết thành viên.");
       }
