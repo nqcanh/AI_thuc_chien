@@ -1,0 +1,19 @@
+# Operating System & Temporary files
+~$*.docx
+~*.tmp
+*.log
+Thumbs.db
+Desktop.ini
+
+# Build artifacts & dependencies
+node_modules/
+.next/
+dist/
+build/
+*.tsbuildinfo
+
+# Classroom & Local scratch
+AI/
+adlc01-classroom/
+open-sdlc-skills/
+Content.docx

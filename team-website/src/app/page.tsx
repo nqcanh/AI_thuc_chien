@@ -101,7 +101,7 @@ export default function HomePage() {
                 <span>nguyenngocanh066206@gmail.com</span>
               </a>
               <a
-                href="https://github.com/nqcanh/AI"
+                href="https://github.com/nqcanh/AI_thuc_chien"
                 target="_blank"
                 rel="noreferrer"
                 className="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white border border-slate-700 transition-colors"
